@@ -11,17 +11,18 @@
     @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap');
 
     :root {
-      --paper: #f4f1e8;
-      --paper-deep: #ebe6da;
+      --paper: #fffdf8;
+      --paper-deep: #fffdf8;
       --ink: #17211c;
       --muted: #5d675f;
-      --green: #0d5c45;
-      --green-dark: #083d30;
+      --green: #003759;
+      --green-dark: #003759;
       --crimson: #A51C30;
       --pekingred: #8B0012;
-      --orange: #e77500;
+      --orange: #ff8f00;
       --orange-dark: #b85400;
       --orange-soft: #f5c88f;
+      --background: rgba(244, 241, 232, .88);
       --rule: rgba(23, 33, 28, .16);
       --white: #fffdf8;
       --serif: "Newsreader", Georgia, serif;
@@ -63,18 +64,18 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      background: rgba(244, 241, 232, .88);
+      background: #003759;
       backdrop-filter: blur(14px);
       border-bottom: 1px solid var(--rule);
     }
     .site-header::before { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: var(--orange); }
     .nav { min-height: 74px; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
-    .brand { font-family: var(--serif); font-size: 1.45rem; font-weight: 600; text-decoration: none; letter-spacing: -.02em; }
-    .brand:hover { color: var(--ink); }
+    .brand { font-family: var(--serif); color: var(--white); font-size: 1.45rem; font-weight: 600; text-decoration: none; letter-spacing: -.02em; }
+    .brand:hover { color: var(--white); }
     .nav-links { display: flex; align-items: center; gap: clamp(1rem, 2.4vw, 2rem); }
-    .nav-links a { font-size: .84rem; font-weight: 600; text-decoration: none; text-transform: uppercase; letter-spacing: .08em; transition: color .2s; }
+    .nav-links a { font-size: .84rem; color: var(--white); font-weight: 600; text-decoration: none; text-transform: uppercase; letter-spacing: .08em; transition: color .2s; }
     .nav-links a:hover { color: var(--orange-dark); }
-    .nav-cta { border: 1px solid var(--ink); border-radius: 99px; padding: .5rem .9rem; }
+    .nav-cta { border: 1px solid var(--white); border-radius: 99px; padding: .5rem .9rem; }
     .menu-button { display: none; background: transparent; border: 0; padding: .5rem; cursor: pointer; }
 
     .hero { min-height: calc(100svh - 74px); display: grid; align-items: center; padding: clamp(4rem, 9vw, 8rem) 0; overflow: hidden; }
@@ -129,7 +130,7 @@
     .publication:last-child { border-bottom: 1px solid var(--rule); }
     .pub-year { color: var(--orange-dark); font-weight: 600; }
     .pub-title { margin: 0 0 .5rem; font-family: var(--serif); font-size: clamp(1.35rem, 2.5vw, 1.9rem); line-height: 1.2; }
-    .pub-meta { margin: 0; color: var(--muted); font-size: .9rem; }
+    .pub-meta { margin: 0; color: var(--ink); font-size: .9rem; }
     .pub-link { white-space: nowrap; font-size: .8rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
     .section-action { margin-top: 2.2rem; }
 
@@ -247,7 +248,7 @@
         <div class="reveal">
           <p class="eyebrow">Causal Inference · Statistical Computing · Multimodal Learning</p>
           <h2>Hi, I'm Yushi</h2>
-          <p class="hero-deck">Transforming genomic, multimodal biomedical, and environmental data into reliable biomedical insights through principled statistical methods</p>
+          <p class="hero-deck">Transforming genomic, real-world, and environmental data into translational insights through principled statistical methods and biomedical AI</p>
           <div class="hero-meta">
             <span>Postdoc in Biostatistics</span>
             <span class="princeton-mark">Princeton PhD '26</span>
@@ -267,7 +268,7 @@
     <section id="about">
       <div class="wrap">
         <div class="section-head reveal">
-          <span class="section-number">01 / About</span>
+          <span class="section-number">About</span>
           <div>
             <p class="section-intro">I am a biostatistics researcher who develops principled and scalable methods in causal inference, statistical learning, computational biology, and trustworthy AI.</p>
           </div>
@@ -293,7 +294,7 @@
     <section id="experience">
       <div class="wrap">
         <div class="section-head reveal">
-          <span class="section-number">02 / Professional Experience</span>
+          <span class="section-number">Professional Experience</span>
         </div>
         <div class="split stagger">
           <div>
@@ -324,7 +325,7 @@
     <section id="publications">
       <div class="wrap">
         <div class="section-head reveal">
-          <span class="section-number">03 / Publications </span>
+          <span class="section-number">Publications </span>
         </div>
         <div class="reveal">
           <span class="section-number">Statistical Genomics</span>
@@ -349,6 +350,11 @@
             <a class="pub-link" href="https://doi.org/10.1177/1176935118810215" target="_blank" rel="noopener">View paper ↗</a>
           </article>
           <span class="section-number"><br>Environmental Statistics</span>
+          <article class="publication">
+            <div class="pub-year">2026</div>
+            <div><h3 class="pub-title">Stochastic user equilibrium with endogenous efficient subnetworks </h3><p class="pub-meta"> Li Y, Chen S, <strong>Tang Y</strong>, and Jin Y · <em>Available at SSRN</em> </p></div>
+            <a class="pub-link" href="https://dx.doi.org/10.2139/ssrn.7590259" target="_blank" rel="noopener">View paper ↗</a>
+          </article>
           <article class="publication">
             <div class="pub-year">2024</div>
             <div><h3 class="pub-title">Global WWTP Microbiome-based Integrative Information Platform: From experience to intelligence </h3><p class="pub-meta"> Xiong F, Su Z, <strong>Tang Y</strong>, Dai T, and Wen D · <em>Environmental Science and Ecotechnology</em> 20: 100370</p></div>
@@ -393,7 +399,7 @@
     <section id="software">
       <div class="wrap">
         <div class="section-head reveal">
-          <span class="section-number">04 / Software and beyond</span>
+          <span class="section-number">Software and beyond</span>
         </div>
         <div class="software-grid stagger">
           <article class="software-card featured">
@@ -417,7 +423,7 @@
     <section id="honors">
       <div class="wrap">
         <div class="section-head reveal">
-          <span class="section-number">05 / Recognition</span>
+          <span class="section-number">Recognition</span>
         </div>
         <ul class="honors-list reveal">
           <li><strong>Reviewers’ Choice Abstract Award</strong><span>American Society of Human Genetics · 2022</span></li>
@@ -447,7 +453,7 @@
   </main>
 
   <footer>
-    <div class="wrap footer-grid"><span>© 2019 - 2026 Yushi Tang</span></div>
+    <div class="wrap footer-grid"><span>© 2019 - 2027 Yushi Tang</span></div>
   </footer>
 
   <script>
